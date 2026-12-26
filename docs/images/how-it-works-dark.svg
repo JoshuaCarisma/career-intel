@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 212" width="940" height="212" role="img"><title>Scan, Score, Email, Reply, Apply</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs><text x="90" y="24" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#5cd0bb" text-anchor="middle" font-weight="700">4:00 AM</text>
+<rect x="10" y="38" width="160" height="112" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="90.0" y="83.0" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#e6edf3" text-anchor="middle" font-weight="700">Scan</text>
+<text x="90.0" y="103.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Searches three</text>
+<text x="90.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">job sites</text>
+<path d="M173 94 L197 94" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<text x="280" y="24" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#5cd0bb" text-anchor="middle" font-weight="700">Then</text>
+<rect x="200" y="38" width="160" height="112" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="280.0" y="83.0" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#e6edf3" text-anchor="middle" font-weight="700">Score</text>
+<text x="280.0" y="103.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Rates each job</text>
+<text x="280.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">against you</text>
+<path d="M363 94 L387 94" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<text x="470" y="24" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#5cd0bb" text-anchor="middle" font-weight="700">6:00 AM</text>
+<rect x="390" y="38" width="160" height="112" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470.0" y="83.0" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#e6edf3" text-anchor="middle" font-weight="700">Email</text>
+<text x="470.0" y="103.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Sends the short</text>
+<text x="470.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">list to you</text>
+<path d="M553 94 L577 94" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<text x="660" y="24" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#f2b160" text-anchor="middle" font-weight="700">Your time</text>
+<rect x="580" y="38" width="160" height="112" rx="8" fill="#35270f" stroke="#f2b160" stroke-width="1.5"/>
+<text x="660.0" y="83.0" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#e6edf3" text-anchor="middle" font-weight="700">Reply</text>
+<text x="660.0" y="103.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Ask for a tailored</text>
+<text x="660.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">resume</text>
+<path d="M743 94 L767 94" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<text x="850" y="24" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#f2b160" text-anchor="middle" font-weight="700">Your time</text>
+<rect x="770" y="38" width="160" height="112" rx="8" fill="#35270f" stroke="#f2b160" stroke-width="1.5"/>
+<text x="850.0" y="83.0" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#e6edf3" text-anchor="middle" font-weight="700">Apply</text>
+<text x="850.0" y="103.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Take a last look</text>
+<text x="850.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">and send it</text>
+<rect x="10" y="181" width="14" height="14" rx="3" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="31" y="193" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="start">Career Intel does this</text>
+<rect x="204" y="181" width="14" height="14" rx="3" fill="#35270f" stroke="#f2b160" stroke-width="1.5"/>
+<text x="225" y="193" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="start">You do this</text></svg>

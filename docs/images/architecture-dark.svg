@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 590" width="940" height="590" role="img"><title>How the parts connect</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs><rect x="235" y="12" width="470" height="566" rx="12" fill="#0d1117" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470" y="42" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#5cd0bb" text-anchor="middle" font-weight="700">Your computer</text>
+<text x="470" y="62" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Runs on a daily schedule</text>
+<rect x="275" y="80" width="390" height="60" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470.0" y="106.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Scan</text>
+<text x="470.0" y="126.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Search, filter, remove repeats</text>
+<path d="M470 142 L470 165" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="168" width="390" height="60" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470.0" y="194.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Score and explain</text>
+<text x="470.0" y="214.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Fit, requirements, main gap</text>
+<path d="M470 230 L470 253" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="256" width="390" height="60" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470.0" y="282.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Tailor documents</text>
+<text x="470.0" y="302.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Resume, cover letter, fact check</text>
+<path d="M470 318 L470 341" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="344" width="390" height="60" rx="8" fill="#12302d" stroke="#5cd0bb" stroke-width="1.5"/>
+<text x="470.0" y="370.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Email</text>
+<text x="470.0" y="390.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Daily digest and replies</text>
+<path d="M470 406 L470 429" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="432" width="390" height="60" rx="8" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="470.0" y="458.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Postgres database</text>
+<text x="470.0" y="478.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Jobs, scores, applications, history</text>
+<path d="M470 494 L470 513" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="275" y="516" width="390" height="48" rx="8" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="470.0" y="536.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Dashboards</text>
+<text x="470.0" y="556.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Demand, fit, gaps and trends</text>
+<rect x="15" y="74" width="170" height="76" rx="8" fill="#161b22" stroke="#3d444d" stroke-width="1.5"/>
+<text x="100.0" y="98.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle" font-weight="700">Job sites</text>
+<text x="100.0" y="118.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Indeed, LinkedIn,</text>
+<text x="100.0" y="137.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Glassdoor</text>
+<path d="M187 110 L272 110" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="15" y="168" width="170" height="148" rx="8" fill="#35270f" stroke="#f2b160" stroke-width="1.5"/>
+<text x="100.0" y="209.5" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Your files</text>
+<text x="100.0" y="229.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Profile and facts</text>
+<text x="100.0" y="248.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">What to watch for</text>
+<text x="100.0" y="267.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Your resumes</text>
+<text x="100.0" y="286.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Writing rules</text>
+<path d="M187 198 L272 198" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M187 286 L272 286" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="755" y="168" width="170" height="148" rx="8" fill="#272244" stroke="#b3a7f7" stroke-width="1.5"/>
+<text x="840.0" y="228.5" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Claude API</text>
+<text x="840.0" y="248.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Reads and scores</text>
+<text x="840.0" y="267.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Drafts edits</text>
+<path d="M668 198 L752 198" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M668 286 L752 286" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="755" y="344" width="170" height="60" rx="8" fill="#35270f" stroke="#f2b160" stroke-width="1.5"/>
+<text x="840.0" y="370.0" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#e6edf3" text-anchor="middle" font-weight="700">Your Gmail</text>
+<text x="840.0" y="390.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#a0a9b3" text-anchor="middle">Read and reply</text>
+<path d="M668 374 L752 374" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/></svg>

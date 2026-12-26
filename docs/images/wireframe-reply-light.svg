@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" role="img"><title>Wireframe: working by email reply</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8590"/></marker></defs><rect x="20" y="14" width="560" height="532" rx="10" fill="#f6f8fa" stroke="#7d8590" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#1f2328" text-anchor="start" font-weight="700">Re: Career intel · date</text>
+<path d="M20 62 L580 62" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="220" y="80" width="340" height="66" rx="8" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="234" y="103" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#b45309" text-anchor="start" font-weight="700">You</text>
+<text x="234" y="129" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Resume for 101. Lead with reporting.</text>
+<rect x="40" y="164" width="400" height="172" rx="8" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.5"/>
+<text x="54" y="187" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#0f766e" text-anchor="start" font-weight="700">Career Intel</text>
+<rect x="54" y="198" width="214" height="32" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="66" y="219" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Tailored resume (Word)</text>
+<text x="54" y="254" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">What changed</text>
+<rect x="160" y="245" width="240" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="160" y="261" width="180" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="294" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Left out</text>
+<rect x="160" y="285" width="210" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="319" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Check first</text>
+<rect x="160" y="310" width="150" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="220" y="354" width="340" height="66" rx="8" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="234" y="377" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#b45309" text-anchor="start" font-weight="700">You</text>
+<text x="234" y="403" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Applied to 101 with that one.</text>
+<rect x="40" y="438" width="400" height="90" rx="8" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.5"/>
+<text x="54" y="461" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#0f766e" text-anchor="start" font-weight="700">Career Intel</text>
+<text x="54" y="486" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Logged: applied, today.</text>
+<rect x="54" y="503" width="260" height="8" rx="4.0" fill="#d8dee4"/>
+<circle cx="580" cy="113" r="12" fill="#0f766e"/>
+<text x="580" y="117.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">1</text>
+<circle cx="580" cy="214" r="12" fill="#0f766e"/>
+<text x="580" y="218.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">2</text>
+<circle cx="580" cy="290" r="12" fill="#0f766e"/>
+<text x="580" y="294.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">3</text>
+<circle cx="580" cy="483" r="12" fill="#0f766e"/>
+<text x="580" y="487.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">4</text>
+<text x="606" y="114" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Plain words</text>
+<text x="606" y="134" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start">No commands to learn</text>
+<text x="606" y="215" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">The file, ready to edit</text>
+<text x="606" y="235" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start">In your own layout</text>
+<text x="606" y="291" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Nothing hidden</text>
+<text x="606" y="311" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start">What changed, what&#x27;s missing</text>
+<text x="606" y="484" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Tracked for you</text>
+<text x="606" y="504" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start">Shows in the next email</text></svg>

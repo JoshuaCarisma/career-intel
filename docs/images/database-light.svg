@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" role="img"><title>The main tables and how they relate</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8590"/></marker></defs><rect x="10" y="30" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="22" y="54" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">runs</text>
+<text x="22" y="77" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Each nightly scan</text>
+<text x="22" y="96" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Status and AI cost</text>
+<rect x="10" y="165" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="22" y="189" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">searches</text>
+<text x="22" y="212" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">One term on one site</text>
+<text x="22" y="231" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Results found</text>
+<rect x="10" y="300" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="22" y="324" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">sightings</text>
+<text x="22" y="347" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Where each job</text>
+<text x="22" y="366" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">was seen</text>
+<rect x="10" y="435" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="22" y="459" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">digests</text>
+<text x="22" y="482" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Each email sent</text>
+<rect x="245" y="30" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="257" y="54" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">employers</text>
+<text x="257" y="77" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Companies you watch</text>
+<text x="257" y="96" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Priority or watching</text>
+<rect x="245" y="165" width="205" height="225" rx="8" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.5"/>
+<text x="257" y="189" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">postings</text>
+<text x="257" y="212" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">One row per job</text>
+<text x="257" y="231" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Title and company</text>
+<text x="257" y="250" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Location and pay</text>
+<text x="257" y="269" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Description</text>
+<text x="257" y="288" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Application link</text>
+<text x="257" y="307" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">First and last seen</text>
+<text x="257" y="326" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Kept, or why not</text>
+<text x="257" y="345" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Repeat of another job</text>
+<rect x="245" y="435" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="257" y="459" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">digest_items</text>
+<text x="257" y="482" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Jobs in each email,</text>
+<text x="257" y="501" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">so none repeat</text>
+<rect x="480" y="30" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="492" y="54" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">job_reads</text>
+<text x="492" y="77" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Why you, main gap</text>
+<text x="492" y="96" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Realistic or stretch</text>
+<rect x="480" y="165" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="492" y="189" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">scores</text>
+<text x="492" y="212" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Fit from 1 to 10</text>
+<text x="492" y="231" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">The reason</text>
+<rect x="480" y="300" width="205" height="90" rx="8" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="492" y="324" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">applications</text>
+<text x="492" y="347" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Stage and date</text>
+<text x="492" y="366" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Resume sent</text>
+<rect x="480" y="435" width="205" height="90" rx="8" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="492" y="459" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">application_events</text>
+<text x="492" y="482" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Calls, interviews,</text>
+<text x="492" y="501" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">offers</text>
+<rect x="715" y="30" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="727" y="54" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">standard_terms</text>
+<text x="727" y="77" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">One name per skill</text>
+<text x="727" y="96" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Whether you hold it</text>
+<rect x="715" y="165" width="205" height="90" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="727" y="189" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">posting_requirements</text>
+<text x="727" y="212" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">What each job asks</text>
+<text x="727" y="231" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Required or preferred</text>
+<rect x="715" y="300" width="205" height="90" rx="8" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="727" y="324" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">documents</text>
+<text x="727" y="347" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Tailored versions</text>
+<text x="727" y="366" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">What changed</text>
+<path d="M112.5 122 L112.5 162" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M112.5 257 L112.5 297" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M347.5 122 L347.5 162" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M582.5 122 L582.5 162" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M817.5 122 L817.5 162" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M582.5 392 L582.5 432" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M347.5 392 L347.5 432" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M217 345 L243 345" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M217 480 L243 480" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M452 210 L478 210" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M687 210 L713 210" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M452 345 L478 345" fill="none" stroke="#7d8590" stroke-width="2"/>
+<path d="M687 345 L713 345" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="480" y="539" width="14" height="14" rx="3" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.5"/>
+<text x="501" y="551" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Center of the system</text>
+<rect x="660" y="539" width="14" height="14" rx="3" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5"/>
+<text x="681" y="551" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start">Your activity</text></svg>

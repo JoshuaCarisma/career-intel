@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 640" width="940" height="640" role="img"><title>Wireframe: the daily email on a computer and a phone</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8590"/></marker></defs><text x="20" y="26" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start" font-weight="700">Computer</text>
+<text x="490" y="26" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#59636e" text-anchor="start" font-weight="700">Phone</text>
+<rect x="20" y="40" width="430" height="585" rx="10" fill="#f6f8fa" stroke="#7d8590" stroke-width="1.5"/>
+<text x="40" y="74" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#1f2328" text-anchor="start" font-weight="700">Career intel · date</text>
+<rect x="40" y="88" width="250" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="40" y="128" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Apply this week</text>
+<path d="M40 138 L430 138" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="40" y="150" width="390" height="158" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="54" y="175" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Job title</text>
+<rect x="128" y="161" width="39" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="147.5" y="175" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Fit</text>
+<rect x="175" y="161" width="53" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="201.5" y="175" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Reach</text>
+<rect x="236" y="161" width="39" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="255.5" y="175" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Pay</text>
+<rect x="54" y="192" width="163.79999999999998" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="220" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Open:</text>
+<rect x="122" y="211" width="170" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="239" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Why you:</text>
+<rect x="122" y="230" width="255" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="258" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Gap:</text>
+<rect x="122" y="249" width="215" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="277" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Send:</text>
+<rect x="122" y="268" width="120" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="296" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Adjust:</text>
+<rect x="122" y="287" width="240" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="40" y="342" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Stretch roles</text>
+<path d="M40 352 L430 352" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="40" y="364" width="390" height="86" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="54" y="389" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Job title</text>
+<rect x="128" y="375" width="39" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="147.5" y="389" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Fit</text>
+<rect x="175" y="375" width="53" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="201.5" y="389" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Reach</text>
+<rect x="54" y="406" width="163.79999999999998" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="54" y="434" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">To get there:</text>
+<rect x="146" y="425" width="240" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="40" y="484" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">What to work on next</text>
+<path d="M40 494 L430 494" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="40" y="512" width="130" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="220" y="512" width="60" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="320" y="512" width="90" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="40" y="538" width="116" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="220" y="538" width="60" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="320" y="538" width="78" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="40" y="564" width="102" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="220" y="564" width="60" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="320" y="564" width="66" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="40" y="590" width="88" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="220" y="590" width="60" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="320" y="590" width="54" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="490" y="40" width="220" height="440" rx="24" fill="#f6f8fa" stroke="#7d8590" stroke-width="1.5"/>
+<text x="508" y="78" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Career intel · date</text>
+<rect x="508" y="90" width="150" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="508" y="126" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Apply this week</text>
+<path d="M508 135 L692 135" fill="none" stroke="#7d8590" stroke-width="2"/>
+<rect x="506" y="146" width="188" height="156" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="520" y="171" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Job title</text>
+<rect x="594" y="157" width="39" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="613.5" y="171" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Fit</text>
+<rect x="520" y="188" width="78.96" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="520" y="218" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Open:</text>
+<rect x="584" y="209" width="96" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="520" y="239" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Why you:</text>
+<rect x="584" y="230" width="87" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="520" y="260" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Gap:</text>
+<rect x="584" y="251" width="78" height="8" rx="4.0" fill="#d8dee4"/>
+<text x="520" y="281" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#59636e" text-anchor="start" font-weight="700">Send:</text>
+<rect x="584" y="272" width="69" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="506" y="314" width="188" height="148" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="520" y="339" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Job title</text>
+<rect x="594" y="325" width="39" height="20" rx="10" fill="#ffffff" stroke="#7d8590" stroke-width="1.2"/>
+<text x="613.5" y="339" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#59636e" text-anchor="middle">Fit</text>
+<rect x="520" y="356" width="78.96" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="520" y="376" width="150" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="520" y="398" width="128" height="8" rx="4.0" fill="#d8dee4"/>
+<rect x="520" y="420" width="106" height="8" rx="4.0" fill="#d8dee4"/>
+<circle cx="450" cy="68" r="12" fill="#0f766e"/>
+<text x="450" y="72.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">1</text>
+<circle cx="450" cy="166" r="12" fill="#0f766e"/>
+<text x="450" y="170.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">2</text>
+<circle cx="450" cy="380" r="12" fill="#0f766e"/>
+<text x="450" y="384.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">3</text>
+<circle cx="450" cy="484" r="12" fill="#0f766e"/>
+<text x="450" y="488.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">4</text>
+<circle cx="710" cy="160" r="12" fill="#0f766e"/>
+<text x="710" y="164.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">5</text>
+<circle cx="502" cy="508" r="12" fill="#0f766e"/>
+<text x="502" y="512.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">1</text>
+<text x="522" y="513" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Summary first</text>
+<circle cx="502" cy="535" r="12" fill="#0f766e"/>
+<text x="502" y="539.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">2</text>
+<text x="522" y="540" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">One card per job</text>
+<circle cx="502" cy="562" r="12" fill="#0f766e"/>
+<text x="502" y="566.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">3</text>
+<text x="522" y="567" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Bigger steps, kept apart</text>
+<circle cx="502" cy="589" r="12" fill="#0f766e"/>
+<text x="502" y="593.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">4</text>
+<text x="522" y="594" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Skills worth building</text>
+<circle cx="502" cy="616" r="12" fill="#0f766e"/>
+<text x="502" y="620.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f6f8fa" text-anchor="middle">5</text>
+<text x="522" y="621" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#1f2328" text-anchor="start">Same order on a phone</text></svg>

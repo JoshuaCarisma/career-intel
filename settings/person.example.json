@@ -1,0 +1,12 @@
+{
+  "name": "Alex Example",
+  "signature": "Alex Example",
+  "degree": "a bachelor's degree in Business Administration",
+  "degree_field_name": "business administration",
+  "degree_family": "business_management",
+  "home_city": "Denver, CO",
+  "home_radius_miles": 25,
+  "home_area": ["denver", "aurora, co", "lakewood, co"],
+  "never_claim": ["six sigma"],
+  "leave_off_resume": ["driver's license"]
+}

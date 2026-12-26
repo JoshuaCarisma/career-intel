@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+backups/
+logs/
+review/
+resumes/
+sources/
+settings/person.json
+settings/watch.json
+settings/candidate.json
+settings/REVIEW.md
+settings/*.tmp
+banks/additions.md
+project_folder/

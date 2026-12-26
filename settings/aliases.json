@@ -1,0 +1,89 @@
+{
+  "_about": "Other spellings of certifications, degrees, tools and employers. Aliases are lowercase; case_sensitive_aliases match only that capitalization. Whether you hold an item comes from your profile.",
+  "terms": [
+    {
+      "id": "cert:cphq",
+      "kind": "certification",
+      "name": "CPHQ (Certified Professional in Healthcare Quality)",
+      "aliases": [
+        "cphq",
+        "certified professional in healthcare quality"
+      ]
+    },
+    {
+      "id": "cert:green_belt",
+      "kind": "certification",
+      "name": "Lean Six Sigma Green Belt",
+      "aliases": [
+        "green belt",
+        "lssgb",
+        "cssgb",
+        "six sigma green belt",
+        "lean six sigma green belt"
+      ]
+    },
+    {
+      "id": "cert:pmp",
+      "kind": "certification",
+      "name": "PMP (Project Management Professional)",
+      "aliases": [
+        "pmp",
+        "project management professional"
+      ]
+    },
+    {
+      "id": "tool:sql",
+      "kind": "tool",
+      "name": "SQL",
+      "aliases": [
+        "sql",
+        "t-sql",
+        "pl/sql",
+        "structured query language"
+      ]
+    },
+    {
+      "id": "tool:excel",
+      "kind": "tool",
+      "name": "Excel",
+      "aliases": [
+        "microsoft excel",
+        "ms excel",
+        "advanced excel",
+        "excel spreadsheets",
+        "excel skills"
+      ],
+      "case_sensitive_aliases": [
+        "Excel"
+      ]
+    },
+    {
+      "id": "degree:analytics",
+      "kind": "degree",
+      "name": "Analytics or data science master's",
+      "aliases": [
+        "master of science in analytics",
+        "ms in analytics",
+        "master's in analytics",
+        "msda",
+        "master of data science",
+        "master's in data science",
+        "ms in data science"
+      ]
+    },
+    {
+      "id": "degree:mba_mha",
+      "kind": "degree",
+      "name": "MBA, MHA or healthcare administration master's",
+      "aliases": [
+        "mba",
+        "mha",
+        "master of business administration",
+        "master of health administration",
+        "master of healthcare administration"
+      ]
+    }
+  ],
+  "employer_aliases": {},
+  "expand_employers": {}
+}
